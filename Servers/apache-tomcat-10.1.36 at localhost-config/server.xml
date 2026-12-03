@@ -142,7 +142,7 @@
              Note: The pattern used is equivalent to using pattern="common" -->
         <Valve className="org.apache.catalina.valves.AccessLogValve" directory="logs" pattern="%h %l %u %t &quot;%r&quot; %s %b" prefix="localhost_access_log" suffix=".txt"/>
 
-      <Context docBase="zepto-products1" path="/zepto-products1" reloadable="true" source="org.eclipse.jst.jee.server:zepto-products1"/></Host>
+      <Context docBase="zepto-products1" path="/zepto-products1" reloadable="true" source="org.eclipse.jst.jee.server:zepto-products1"/><Context docBase="amazon-search" path="/amazon-search" reloadable="true" source="org.eclipse.jst.jee.server:amazon-search"/><Context docBase="path-variable" path="/path-variable" reloadable="true" source="org.eclipse.jst.jee.server:path-variable"/><Context docBase="model-attributes" path="/model-attributes" reloadable="true" source="org.eclipse.jst.jee.server:model-attributes"/></Host>
     </Engine>
   </Service>
 </Server>

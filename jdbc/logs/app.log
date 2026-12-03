@@ -1,6 +1,8 @@
-2026-09-22 23:17:35 DEBUG DebitAndCredit - inside the loop
-2026-09-22 23:17:35 INFO  DebitAndCredit - Sender Balance: -4000
-2026-09-22 23:17:35 INFO  DebitAndCredit - Updated Record: 1
-2026-09-22 23:17:35 DEBUG DebitAndCredit - Getting inside the credit loop....
-2026-09-22 23:17:35 INFO  DebitAndCredit - Receiver current Balance is : 9000
-2026-09-22 23:17:35 INFO  DebitAndCredit - Final records: 1
+2026-11-15 14:39:08 TRACE DebitAndCredit - doFundTransfer().....START
+2026-11-15 14:39:09 DEBUG DebitAndCredit - inside the loop
+2026-11-15 14:39:09 INFO  DebitAndCredit - Sender Balance: -12000
+2026-11-15 14:39:09 INFO  DebitAndCredit - Updated Record: 1
+2026-11-15 14:39:09 DEBUG DebitAndCredit - Getting inside the credit loop....
+2026-11-15 14:39:09 INFO  DebitAndCredit - Receiver current Balance is : 17000
+2026-11-15 14:39:09 INFO  DebitAndCredit - Final records: 1
+2026-11-15 14:39:09 TRACE DebitAndCredit - doFundTransfer() ... END

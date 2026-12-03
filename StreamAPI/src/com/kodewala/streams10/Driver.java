@@ -13,6 +13,11 @@ public class Driver {
 		Optional<Character> res =  word.chars().mapToObj(c -> (char) c).filter(ch -> word.indexOf(ch) == word.lastIndexOf(ch))
 				.findFirst();
 		
+		
+		Optional<Character> res1 =  word.chars().mapToObj(ch-> (char) ch).filter(ch->word.indexOf(ch) == word.lastIndexOf(ch)).findFirst();	
+		
+		System.out.println(res1.get());
+		
 		// if you want 2nd most non Repeating character 
 		
 		Optional<Character> result =  word.chars().mapToObj(c -> (char) c).filter(ch -> word.indexOf(ch) == word.lastIndexOf(ch))

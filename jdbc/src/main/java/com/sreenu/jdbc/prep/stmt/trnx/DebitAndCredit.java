@@ -36,15 +36,22 @@ public class DebitAndCredit {
 			}
 			System.out.println("Sender Balance: " + senderBalance);
 			
+			
 			// START - the Transaction
 			con.setAutoCommit(false);
 			
 			PreparedStatement p2 = con.prepareStatement(DBDetails.UPDATE_BALANCE);
 			senderBalance = senderBalance - moneyToTransfer;
 			p2.setInt(1, senderBalance);
-			p2.setInt(2, 12345);
+			p2.setInt(2, 12345); 
 			int updatedRecord = p2.executeUpdate();
 			System.out.println("Updated Record: " + updatedRecord);
+			
+			/* Thread.sleep(20000);
+			
+			String len = null;
+			System.out.println(len.length()); */
+			
 			PreparedStatement p3 = con.prepareStatement(DBDetails.GET_BALANCE);
 			p3.setInt(1, 56789);
 			int receiverBalance = 0;

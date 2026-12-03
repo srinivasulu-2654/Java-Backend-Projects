@@ -29,7 +29,7 @@ public class SignUpController {
 
 		String userId = first + last + phone;
 
-		model.addAttribute("user", userId);
+//		model.addAttribute("user", userId);
 		
 
 		// setting the value

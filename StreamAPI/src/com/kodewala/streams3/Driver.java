@@ -16,9 +16,9 @@ public class Driver {
 		
 		// set.add() -> if  present -> return false or else return true
 		
-//		List<Integer>output = input.stream().filter(w-> st.add(w)).collect(Collectors.toList());
+		List<Integer>output = input.stream().filter(w-> st.add(w)).collect(Collectors.toList());
 		
-		List<Integer>output = input.stream().distinct().collect(Collectors.toList());
+//		List<Integer>output = input.stream().distinct().collect(Collectors.toList());
 	
 		System.out.println(output);
 	}

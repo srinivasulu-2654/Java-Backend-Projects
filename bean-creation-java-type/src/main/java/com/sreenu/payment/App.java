@@ -16,6 +16,6 @@ public class App
         
         SpringConfig springConfig = context.getBean(SpringConfig.class);
         
-        springConfig.printPaymentDetails();
+        springConfig.createPayment2();
     }
 }

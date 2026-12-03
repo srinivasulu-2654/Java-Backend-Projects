@@ -28,10 +28,10 @@ class Employeee {
 		return this.name.equals(e.name);
 	}
 	
-	@Override
-	public int hashCode() {
-		return this.name.hashCode();
-	}
+//	@Override
+//	public int hashCode() {
+//		return this.name.hashCode();
+//	}
 	
 }
 

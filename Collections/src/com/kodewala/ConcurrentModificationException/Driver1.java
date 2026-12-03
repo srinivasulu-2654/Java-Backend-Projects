@@ -18,7 +18,7 @@ public class Driver1 {
 		while(itr.hasNext()) { 
 			String ele = itr.next();
 			if(ele.startsWith("#")) {
-				products.remove(ele);
+				itr.remove();
 				System.out.println("Removing the junk element"); 
 			}
 			System.out.println(ele);

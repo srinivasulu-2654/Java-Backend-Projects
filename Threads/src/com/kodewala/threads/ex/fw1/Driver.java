@@ -20,6 +20,8 @@ public class Driver {
 			
 		ExecutorService es =  Executors.newFixedThreadPool(4); // this will be tell us how many threads will create
 		
+		//The pool is configured for 4 worker threads. The threads are generally created as needed when tasks are submitted, rather than all necessarily starting immediately.
+		
 		EmailSender task = new EmailSender();
 		es.submit(task); // so any of the 4 threads will execute this
 	}  

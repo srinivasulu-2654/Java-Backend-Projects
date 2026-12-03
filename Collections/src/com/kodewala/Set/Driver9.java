@@ -46,17 +46,18 @@ public class Driver9 {
 		TreeSet<Personnnnn> ts = new TreeSet<Personnnnn>(); // will do the sorting of the data
 		
 		Personnnnn p1 = new Personnnnn(100,"Rajesh");
-		Personnnnn p2 = new Personnnnn(60,"Hemanth");
+		Personnnnn p2 = new Personnnnn(172,"Hemanth");
 		Personnnnn p3 = new Personnnnn(120,"Pavan");
 		Personnnnn p4 = new Personnnnn(82,"Kiran");
-		Personnnnn p5 = new Personnnnn(172,"Hemanth");
+		Personnnnn p5 = new Personnnnn(172,"aravind");
+		Personnnnn p6 = new Personnnnn(60,"ravi");
 		
 		ts.add(p1);
 		ts.add(p2);
 		ts.add(p3);
 		ts.add(p4);
 		ts.add(p5);
-		
+		ts.add(p6);		
 		System.out.println(ts);
 	
 		for(Personnnnn obj : ts) {

@@ -30,7 +30,7 @@ public class Driver2 {
 		
 		
 		Person2 p1 = new Person2("Sreenu", "Polukanti");
-		Person2 p2 = new Person2("Sreenu", "Polukanti");
+		Person2 p2 = new Person2("Sreenu", "Kumar");
 		
 		System.out.println(p1.equals(p2)); 
 		System.out.println(p1.hashCode() + " and " + p2.hashCode());

@@ -23,6 +23,8 @@ public class App
        
        System.out.println(payment1 == payment2); // true  coz by default it is singleton right
        
+     
+       
        payment2.destroy();
        
        

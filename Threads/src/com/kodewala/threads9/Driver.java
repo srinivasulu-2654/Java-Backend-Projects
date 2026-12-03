@@ -5,10 +5,11 @@ class FirstThread extends Thread {
 	@Override
 	public void run() {
 		System.out.println("FirstThread.run().... START " + Thread.currentThread().getName());
-//		Thread.yield(); //  pause the current thread and give the chance to other thread.
+		Thread.yield(); //  pause the current thread and give the chance to other thread.
 		System.out.println("FirstThread.run().... END " + Thread.currentThread().getName());
 	}
 }
+
 
 class SecondThread extends Thread {
 	

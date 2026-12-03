@@ -35,7 +35,7 @@ public class Driver {
 			 //assume we are handling here =>  handle --> closing part
 		}
 		
-		// automatically finally block will exceute by java
+		// automatically finally block will execute by java
 	}
 
 

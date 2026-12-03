@@ -2,7 +2,7 @@ package com.kodewala.threads7;
 
 /*
  -> here for example in synchronized method if there will be around 50 lines of code which is not calculating our code logic
- 	-> then it will be slow down the performance right -> becuase in that synchonized block it will become single threaded on particular object
+ 	-> then it will be slow down the performance right -> because in that synchronized block it will become single threaded on particular object
  	System.out.println("Some other logic .......... 50 lines of code..........."); // slow down the performance right(these are not be in single threaded)
  	-> so here that is not critical even 100 lines of code also it won't affect our logic -> but will slow down the performance right
  		-> Now, Synchronization will not the right way to do

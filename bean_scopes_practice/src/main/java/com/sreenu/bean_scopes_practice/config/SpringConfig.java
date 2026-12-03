@@ -8,14 +8,13 @@ import com.sreenu.bean_scopes_practice.beans.Payment;
 
 @Configuration
 public class SpringConfig {
-	
-	@Bean("payment")
-	@Scope("prototype")
-//	@Scope("request")
-	public Payment doPayment() {
 		
-		Payment p = new Payment();
-		p.setRefNo("Pay12345");
-		return p;
+	@Bean("payment")
+//	@Scope("prototype")
+	public Payment doPayment()
+	{
+		Payment payment = new Payment();
+		payment.setRefId("Ref1234");
+		return payment;
 	}
 }

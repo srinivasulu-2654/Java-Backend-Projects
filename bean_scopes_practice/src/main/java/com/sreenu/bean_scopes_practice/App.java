@@ -14,13 +14,16 @@ public class App
 {
     public static void main( String[] args )
     {
-        ApplicationContext con = new AnnotationConfigApplicationContext(SpringConfig.class);
-        Payment pay1 = (Payment) con.getBean("payment");
-        System.out.println(pay1.getRefNo());
+        ApplicationContext context = new AnnotationConfigApplicationContext(SpringConfig.class);
         
-        Payment pay2 = (Payment) con.getBean("payment");
-        System.out.println(pay2.getRefNo());
+        Payment payment =  (Payment) context.getBean("payment");
         
-        System.out.println(pay1 == pay2);
+        System.out.println(payment.getRefId());
+        
+        Payment payment1 =  (Payment) context.getBean("payment");
+        
+        System.out.println(payment1.getRefId());
+        
+        System.out.println(payment == payment1);
     }
 }

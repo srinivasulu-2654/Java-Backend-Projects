@@ -12,7 +12,11 @@ public class Driver {
 		
 		List<Integer> nums = Arrays.asList(123000,56000,1233434,10000,12000,123000);
 		
-		Optional<Integer> res = nums.stream().distinct().sorted((a,b)-> (b-a)).skip(1).findFirst();
+//		Optional<Integer> res = nums.stream().distinct().sorted((a,b)-> (b-a)).skip(1).findFirst();
+		
+		// like this also we can do v.v.v.v.v.v.v.v.Imp -> asked in "Modefin Interview"
+		
+		Optional<Integer> res =  nums.stream().distinct().sorted(Comparator.reverseOrder()).skip(1).findFirst();
 		
 		System.out.println(res.get());
 	}

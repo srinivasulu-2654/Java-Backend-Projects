@@ -2,14 +2,14 @@ package com.sreenu.bean_scopes_practice.beans;
 
 public class Payment {
 	
-	private String refNo;
+	private String refId;
 
-	public String getRefNo() {
-		return refNo;
+	public String getRefId() {
+		return refId;
 	}
 
-	public void setRefNo(String refNo) {
-		this.refNo = refNo;
+	public void setRefId(String refId) {
+		this.refId = refId;
 	}
 	
 	

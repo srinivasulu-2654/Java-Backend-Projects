@@ -19,7 +19,8 @@ import com.sreenu.jdbc.prep.stmt.DBDetails;
  -> so if we write some unnecessary system.out.println lines -> for example -> if these are running 10k transaction/min
  -> then it will be waste of time to run those unnecessary lines right
  -> thus here we are using -> logging
- */
+ 
+*/
 
 public class DebitAndCredit {
 	

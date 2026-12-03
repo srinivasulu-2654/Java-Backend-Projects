@@ -60,6 +60,8 @@ public class CategoryEntity { // Parent
 	public void setProductEntity(List<ProductEntity> productEntity) {
 		this.productEntity = productEntity;
 	}
+	
+	
 
 //	public ProductEntity getProductEntity() {
 //		return productEntity;
@@ -68,6 +70,8 @@ public class CategoryEntity { // Parent
 //	public void setProductEntity(ProductEntity productEntity) {
 //		this.productEntity = productEntity;
 //	}
+	
+	
 	
 	
 }

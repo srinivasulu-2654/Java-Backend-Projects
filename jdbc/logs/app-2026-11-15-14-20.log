@@ -1,0 +1,6 @@
+2026-11-15 14:20:16 DEBUG DebitAndCredit - inside the loop
+2026-11-15 14:20:16 INFO  DebitAndCredit - Sender Balance: -11000
+2026-11-15 14:20:16 INFO  DebitAndCredit - Updated Record: 1
+2026-11-15 14:20:16 DEBUG DebitAndCredit - Getting inside the credit loop....
+2026-11-15 14:20:16 INFO  DebitAndCredit - Receiver current Balance is : 16000
+2026-11-15 14:20:16 INFO  DebitAndCredit - Final records: 1

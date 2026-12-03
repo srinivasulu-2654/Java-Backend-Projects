@@ -1,5 +1,6 @@
 package com.sreenu.config;
 
+import org.springframework.beans.factory.annotation.Qualifier;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.ComponentScan;
 import org.springframework.context.annotation.Configuration;
@@ -12,7 +13,7 @@ import com.sreenu.pojo.Employee;
 public class SpringConfig {
 	
 	@Bean("emp1")
-//	@Primary
+	@Primary
 	public Employee createEmployee1() {
 		Employee e = new Employee("kodewala1","Academy1","Engineering");
 		return e;

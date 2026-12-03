@@ -6,9 +6,9 @@ Waiter started serving Food...[Waiter]
 Food is being preparing......[cook]
 Food is prepared to serve.....[cook]
 
--> so here there won't make sense right -> becuase of there is not even having the meaning
+-> so here there won't make sense right -> because of there is not even having the meaning
 -> to make the meaningful there is concept called "join" -> (t1.join();) -> so this is the solution	
--> here join(0) -> should wait forever and incase of greater than 0 then it will wait for certain time join(10000)
+-> here join(0) -> should wait forever and Incase of greater than 0 then it will wait for certain time join(10000)
 -> join(-100)  -> timeout cannot be negative right
 -> sleep and wait can you output if you harcode the value -> but in real time it won't right we dont know the value right
 

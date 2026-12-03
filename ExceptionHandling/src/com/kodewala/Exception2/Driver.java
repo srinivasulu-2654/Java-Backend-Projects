@@ -7,6 +7,7 @@ public class Driver {
 		String name = "";
 		
 		System.out.println(name.length()); // compiler is not forcing -> unchecked exception
+	
 		
 		
 		// checked exception

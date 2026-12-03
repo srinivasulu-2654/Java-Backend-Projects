@@ -8,6 +8,8 @@ public class Driver {
 		
 		// using constructor ..... (Mandatory and Immutable)
 		
+		// here once employee object is created we can't change the address object
+		
 		Employee employee = new Employee("nitish", "yadav", "nitish.y@tcs.com", "Inc013232", address);
 		
 		// using setter to inject the Address object (Optional and mutable)

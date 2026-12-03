@@ -10,7 +10,7 @@
            https://www.springframework.org/schema/context/spring-context.xsd">
 
     <!-- Scans all @Controller, @Service, @Repository, @Component classes -->
-    <context:component-scan basae-package="com.sreenu"/>
+    <context:component-scan base-package="com.sreenu"/>
 
     <!-- Handles @RequestMapping, @GetMapping, @PostMapping -->
     <bean class="org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerMapping"/>

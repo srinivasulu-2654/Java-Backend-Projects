@@ -20,7 +20,7 @@ public class Driver1 {
 
 	public static void main(String[] args) throws InterruptedException, ExecutionException {
 			
-		ExecutorService es =  Executors.newFixedThreadPool(5); // this will be tell us how many threads will create
+		ExecutorService es =  Executors.newFixedThreadPool(2); // this will be tell us how many threads will create
 		
 		EmailSender1 task = new EmailSender1();
 		

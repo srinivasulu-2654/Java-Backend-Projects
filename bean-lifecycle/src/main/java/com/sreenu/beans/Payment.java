@@ -23,7 +23,7 @@ public class Payment {
 		System.out.println("3. Bean Initialized");
 	}
 	
-	@PreDestroy
+	@PreDestroy   // this will execute only after closing the "Ioc Container"
 	public void destroy() {
 		System.out.println("4. Bean Destroy");
 	}
