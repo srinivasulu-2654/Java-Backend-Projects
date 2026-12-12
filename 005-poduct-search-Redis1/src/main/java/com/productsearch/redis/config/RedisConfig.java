@@ -15,7 +15,7 @@ import com.productsearch.entity.ProductEntity;
 public class RedisConfig {
 	
 	 @Bean
-	    public RedisCacheConfiguration cacheConfiguration() {
+	 public RedisCacheConfiguration cacheConfiguration() {
 
 	        return RedisCacheConfiguration.defaultCacheConfig()
 	                .entryTtl(Duration.ofMinutes(1))

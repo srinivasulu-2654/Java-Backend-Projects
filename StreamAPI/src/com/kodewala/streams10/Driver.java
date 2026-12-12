@@ -14,6 +14,7 @@ public class Driver {
 				.findFirst();
 		
 		
+		
 		Optional<Character> res1 =  word.chars().mapToObj(ch-> (char) ch).filter(ch->word.indexOf(ch) == word.lastIndexOf(ch)).findFirst();	
 		
 		System.out.println(res1.get());
